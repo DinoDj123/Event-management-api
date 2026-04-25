@@ -1,5 +1,3 @@
-Here’s a concise, ready-to-use README in English.
-
 # Event Management API (Laravel 12, PHP 8.2, MySQL)
 
 A REST API for managing events and attendees with token-based authentication via Laravel Sanctum.
